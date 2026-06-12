@@ -1,23 +1,26 @@
-Olá, eu sou Larissa Vitória! 👋
+# Olá, eu sou Vitória Silva! 👋
 
-🎓 Estudante de Tecnologia
+💻 Estudante de Tecnologia
 
 🚀 Participante do Programa Mulher Digital
 
-💻 Em transição de carreira para a área de Tecnologia
+🔐 Atualmente estudando Cybersecurity
 
-📚 Atualmente estudando:
-- Redes de Computadores
-- Linux
-- Suporte Técnico
-- Cybersecurity
+🌐 Redes de Computadores
 
-🌱 Compartilhando minha jornada de aprendizado e desenvolvimento profissional.
+🐧 Linux
 
-## Objetivo
+📚 Em transição de carreira para a área de Tecnologia
 
-Busco minha primeira oportunidade na área de tecnologia, onde possa aplicar meus conhecimentos, continuar aprendendo e contribuir com soluções que gerem impacto positivo.
+## Sobre mim
+
+Sou apaixonada por aprendizado contínuo e estou construindo minha trajetória na área de tecnologia através de cursos, projetos e novas experiências.
+
+Atualmente estudo Cybersecurity, Redes de Computadores e Linux, buscando desenvolver habilidades que me preparem para minha primeira oportunidade em TI.
 
 ## Conecte-se comigo
 
-LinkedIn: https://www.linkedin.com/in/vitoriasilva24/
+🔗 LinkedIn:
+https://www.linkedin.com/in/larissa-silva-48
+
+📍 São Paulo, Brasil

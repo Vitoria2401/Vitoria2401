@@ -10,7 +10,7 @@ Olá, eu sou Larissa Vitória! 👋
 - Redes de Computadores
 - Linux
 - Suporte Técnico
-- Segurança da Informação
+- Cybersecurity
 
 🌱 Compartilhando minha jornada de aprendizado e desenvolvimento profissional.
 
